@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "bbq-grillled-chicken",
+    "price": 320,
+    "category": "starter",
+    "description": "Tender chicken marinated in spices and grilled to perfection.",
+    "image": "images/bbq-grilled-chicken-leg.jpg.jpg"
+  },
+  {
+    "id": 2,
+    "name": "chicken-breast and rice",
+    "price": 350,
+    "category": "main",
+    "description": "Juicy grilled chicken-breast wih rice.",
+    "image": "images/chicken breast-rice.jpg.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Grilled Chicken rice",
+    "price": 380,
+    "category": "main",
+    "description": "Healthy grilled chicken infused with rice.",
+    "image": "images/grilled-chicken-rice.jpg.png"
+  },
+  {
+    "id": 4,
+    "name": "Herb Grilled Chicken",
+    "price": 360,
+    "category": "main",
+    "description": "Barbecue glazed grilled chicken with smoky flavors.",
+    "image": "images/herb-grilled-chicken.jpg.jpg"
+  },
+  {
+    "id": 5,
+    "name": "meat-skewer",
+    "price": 300,
+    "category": "starter",
+    "description": "Succulent meat kebabs grilled over open flame.",
+    "image": "images/meat-skewer.jpg.jpg"
+  },
+  {
+    "id": 6,
+    "name": "shish-kabeb",
+    "price": 340,
+    "category": "starter",
+    "description": "Meat marinated with Indian spices and grilled.",
+    "image": "images/shish-kebab.jpg.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Tandoori-chicken",
+    "price": 390,
+    "category": "main",
+    "description": "Juciy grilled chicken with indian herbs",
+    "image": "images/tandoori-chicken.jpg.jpg"
+  }
+]
