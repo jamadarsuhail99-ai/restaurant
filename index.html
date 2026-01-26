@@ -1,162 +1,196 @@
 <!DOCTYPE html>
-<link lang="en">
-<link>
+<html lang="en">
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EMBER</title>
-
-    <!-- Font Awesome Icons -->
+    <title>EMBER | Fine European Dining</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <!-- Main CSS -->
-    <link rel="stylesheet" href="style.CSS/style.css"> 
+    <link rel="stylesheet" href="style.CSS/style.css">
 </head>
 <body>
 
-<!-- ================= NAVBAR ================= -->
+  <div class="intro-overlay" id="introModal">
+    <div class="intro-card">
+        <button class="intro-dismiss" id="closeIntro" aria-label="Close">&times;</button>
+        
+        <div class="intro-content">
+            <div class="intro-photo-frame">
+                <img src="images/Profile.jpg" alt="Developer" class="intro-photo">
+            </div>
+            <h2 class="intro-name">𝓢𝓾𝓱𝓪𝓲𝓵.𝓙𝓪𝓶𝓪𝓭𝓪𝓻</h2>
+            <span class="intro-tag">Digital Architect</span>
+            <p class="intro-subtext">Crafted with precision & passion.</p>
+        </div>
+    </div>
+</div>
+
 <nav class="navbar">
     <div class="container nav-container">
-
-        <a href="#" class="logo">𝓮𝓶𝓫𝓮𝓻.<span>.</span></a>
-
+        <a href="#" class="logo">𝓮𝓶𝓫𝓮𝓻<span>.</span></a>
         <ul class="nav-list">
             <li><a href="#home" class="nav-link">Home</a></li>
             <li><a href="#about" class="nav-link">Our Story</a></li>
             <li><a href="#menu" class="nav-link">Menu</a></li>
+            <li><a href="#specials" class="nav-link">Specials</a></li>
             <li><a href="#contact" class="nav-link">Contact</a></li>
         </ul>
-
         <div class="nav-actions">
-            <a href="#contact" class="btn btn-sm primary">Book a Table</a>
-            <button class="mobile-nav-toggle" aria-label="Toggle navigation">
-                <i class="fas fa-bars"></i>
-            </button>
+            <button class="btn btn-sm primary open-res-btn">Book a Table</button>
+            <button class="mobile-nav-toggle"><i class="fas fa-bars"></i></button>
         </div>
     </div>
 </nav>
 
-<!-- ================= MAIN CONTENT ================= -->
-<main>
-
-<!-- ================= HERO SECTION ================= -->
 <section class="hero" id="home">
-    <div class="hero-overlay"></div>
-
     <div class="hero-content container">
-        <span class="hero-badge">Est. 2026</span>
-        <h1 class="hero-title">Authentic Flavors, <br>Fresh Ingredients</h1>
-        <p class="hero-subtitle">
-            Experience culinary excellence crafted with passion in the heart of Mumbai.
-        </p>
-
-        <div class="hero-buttons">
+        <span class="hero-badge reveal">Est. 2020</span>
+        <h1 class="hero-title reveal">The Art of <br>European Flavors</h1>
+        <p class="hero-subtitle reveal">Exquisite culinary craftsmanship in the heart of Mumbai.</p>
+        <div class="hero-buttons reveal">
             <a href="#menu" class="btn primary">Explore Menu</a>
-            <a href="#about" class="btn outline">Our Story</a>
+            <button class="btn outline open-res-btn">Reservations</button>
         </div>
     </div>
 </section>
 
-<!-- ================= ABOUT SECTION ================= -->
 <section id="about" class="section about">
     <div class="container">
         <div class="about-grid">
-
-            <div class="about-image-wrapper">
-                <img src="images/image.jpg"
-                     alt="Exquisite Dish"
-                     class="main-img">
-
+            <div class="about-image-wrapper reveal">
+                <img src="https://dt4l9bx31tioh.cloudfront.net/eazymedia/eazytrendz/4940/trend20250731092145.jpg?width=750&height=436&mode=crop" alt="Plating" class="main-img">
                 <div class="experience-badge">
-                    <span class="num">15+</span>
+                    <span class="num">5+</span>
                     <span class="txt">Years of<br>Excellence</span>
                 </div>
             </div>
-
-            <div class="about-text">
-                <span class="sub-heading">Fine Dining Experience</span>
-                <h2 class="section-title">Our Culinary Journey</h2>
-                <p>
-                    Ember is dedicated to serving fresh, hygienic, and flavorful dishes made from quality ingredients.
-                </p>
-                <p>
-                    Located in the heart of Mumbai, we pride ourselves on exceptional service and a warm atmosphere.
-                </p>
-                <a href="#menu" class="btn-text">
-                    Discover our specialties <i class="fas fa-arrow-right"></i>
-                </a>
+            <div class="about-text reveal">
+                <span class="sub-heading">Our Story</span>
+                <h2 class="section-title">A Heritage of Taste</h2>
+                <p>Ember blends traditional European techniques with fresh, local ingredients. Our kitchen is a laboratory of flavor, dedicated to the art of the perfect meal.</p>
+                <a href="#menu" class="btn-text">View Specialties <i class="fas fa-arrow-right"></i></a>
             </div>
-
         </div>
     </div>
 </section>
 
-<!-- ================= MENU SECTION ================= -->
 <section id="menu" class="section-light">
     <div class="container">
-
-        <div class="section-header">
-            <span class="sub-heading">Selection</span>
-            <h2 class="section-title">From Our Kitchen</h2>
+        <div class="section-header text-center">
+            <span class="sub-heading">Menu</span>
+            <h2 class="section-title">The Seasonal Selection</h2>
+            <div class="decorative-divider"><span class="line"></span><i class="fas fa-leaf"></i><span class="line"></span></div>
         </div>
 
-        <div class="menu-search">
-            <input type="text" id="searchInput" placeholder="Search dishes..." aria-label="Search menu">
-        </div>
-
-        <div class="filter-group">
-            <button class="filter-btn active" data-category="all">All Dishes</button>
-            <button class="filter-btn" data-category="starter">Starters</button>
-            <button class="filter-btn" data-category="main">Main Course</button>
-            <button class="filter-btn" data-category="dessert">Desserts</button>
+        <div class="menu-controls">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Search for a dish...">
+            </div>
+            <div class="filter-group">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="starter">Starters</button>
+                <button class="filter-btn" data-category="main">Mains</button>
+                <button class="filter-btn" data-category="dessert">Desserts</button>
+            </div>
         </div>
 
         <div class="menu-grid" id="menuContainer"></div>
-
     </div>
 </section>
 
-</main>
+<section id="specials" class="section">
+    <div class="container">
+        <h2 class="section-title text-center">Weekly Pairings</h2>
+        <div class="table-container reveal">
+            <table class="specials-table">
+                <thead>
+                    <tr><th>Day</th><th>Signature Dish</th><th>Wine Pairing</th><th>Price</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Monday</td><td>Truffle Risotto</td><td>Chardonnay</td><td>₹1,250</td></tr>
+                    <tr><td>Friday</td><td>Lobster Thermidor</td><td>Champagne</td><td>₹2,400</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
 
-<!-- ================= FOOTER ================= -->
-<footer class="footer">
-    <div class="container footer-grid">
-
-        <div class="footer-brand">
-            <h2 class="logo">DB<span>.</span></h2>
-            <p>Crafting moments through flavor since 2026.</p>
-
-            <div class="social-icons">
-                <a href="#"><i class="fab fa-instagram"></i></a>
-                <a href="#"><i class="fab fa-facebook"></i></a>
-                <a href="#"><i class="fab fa-twitter"></i></a>
+<footer class="footer" id="contact"> <div class="container footer-grid">
+        <div class="footer-column brand-col">
+            <a href="#" class="logo">𝓮𝓶𝓫𝓮𝓻<span>.</span></a>
+            <p class="footer-desc">Crafting moments through flavor since 2020. Experience the heart of Europe in Mumbai.</p>
+            <div class="social-links">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
             </div>
         </div>
-
-        <div class="footer-links">
-            <h4>Explore</h4>
-            <a href="#about">About Us</a>
-            <a href="#menu">Menu</a>
-            <a href="#images">Gallery</a>
-            <a href="#contact">Reservations</a>
+        <div class="footer-column links-col">
+            <h4 class="footer-title">Explore</h4>
+            <ul class="footer-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Our Story</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
         </div>
-
-        <div class="footer-contact" id="contact">
-            <h4>Visit Us</h4>
-            <p><i class="fas fa-map-marker-alt"></i> Nariman Point, Mumbai, India</p>
-            <p><i class="fas fa-phone"></i> +91 98765 43210</p>
-            <p><i class="fas fa-envelope"></i> hello@ember.com</p>
+        <div class="footer-column contact-col">
+            <h4 class="footer-title">Visit Us</h4>
+            <div class="contact-info">
+                <p><i class="fas fa-map-marker-alt"></i> Nariman Point, Mumbai, India</p>
+                <p><i class="fas fa-phone-alt"></i> +91 98765 43210</p>
+                <p><i class="fas fa-envelope"></i> reservations@ember.com</p>
+            </div>
         </div>
-
     </div>
-
     <div class="footer-bottom">
         <div class="container">
-            <p>&copy; 2026 Ember. Designed with Excellence.</p>
+            <p>&copy; 2020 Ember. Designed with Excellence.</p>
+            <button id="backToTop" class="back-to-top"><i class="fas fa-chevron-up"></i></button>
         </div>
     </div>
 </footer>
 
-<script type="module" src="style.CSS/first.js/script.js"></script>
+<div class="modal-overlay" id="reservationModal">
+    <div class="modal-content glass-form">
+        <button class="close-modal" aria-label="Close">&times;</button>
+        <div class="form-header">
+            <h2 class="form-title">Reserve a Table</h2>
+            <p class="form-subtitle">Join us for an unforgettable culinary experience.</p>
+        </div>
+        <form id="reservationForm">
+            <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="e.g. Jean Dupont" required>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Date</label>
+                    <input type="date" required>
+                </div>
+                <div class="form-group">
+                    <label>Time</label>
+                    <input type="time" required>
+                </div>
+            </div>
+            <div class="form-group">
+                <label>Guests</label>
+                <select required>
+                    <option value="2">2 People</option>
+                    <option value="4">4 People</option>
+                    <option value="6">6+ People</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Special Requests</label>
+                <textarea placeholder="Birthdays, anniversaries, etc." rows="2"></textarea>
+            </div>
+            <button type="submit" class="btn primary full-width curved-btn">Confirm Booking</button>
+        </form>
+    </div>
+</div>
 
+<script src="style.CSS/first.js/script.js"></script>
 </body>
 </html>

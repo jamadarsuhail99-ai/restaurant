@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "name": "bbq-grillled-chicken",
+    "name": "BBQ Grilled Chicken",
     "price": 320,
     "category": "starter",
     "description": "Tender chicken marinated in spices and grilled to perfection.",
@@ -9,18 +9,18 @@
   },
   {
     "id": 2,
-    "name": "chicken-breast and rice",
+    "name": "Chicken Breast and Rice",
     "price": 350,
     "category": "main",
-    "description": "Juicy grilled chicken-breast wih rice.",
+    "description": "Juicy grilled chicken breast served with rice.",
     "image": "images/chicken breast-rice.jpg.jpg"
   },
   {
     "id": 3,
-    "name": "Grilled Chicken rice",
+    "name": "Grilled Chicken Rice",
     "price": 380,
     "category": "main",
-    "description": "Healthy grilled chicken infused with rice.",
+    "description": "Healthy grilled chicken infused with flavorful rice.",
     "image": "images/grilled-chicken-rice.jpg.png"
   },
   {
@@ -28,20 +28,20 @@
     "name": "Herb Grilled Chicken",
     "price": 360,
     "category": "main",
-    "description": "Barbecue glazed grilled chicken with smoky flavors.",
+    "description": "Herb-glazed grilled chicken with smoky flavors.",
     "image": "images/herb-grilled-chicken.jpg.jpg"
   },
   {
     "id": 5,
-    "name": "meat-skewer",
+    "name": "Meat Skewer",
     "price": 300,
     "category": "starter",
-    "description": "Succulent meat kebabs grilled over open flame.",
+    "description": "Succulent meat kebabs grilled over an open flame.",
     "image": "images/meat-skewer.jpg.jpg"
   },
   {
     "id": 6,
-    "name": "shish-kabeb",
+    "name": "Shish Kebab",
     "price": 340,
     "category": "starter",
     "description": "Meat marinated with Indian spices and grilled.",
@@ -49,10 +49,66 @@
   },
   {
     "id": 7,
-    "name": "Tandoori-chicken",
+    "name": "Tandoori Chicken",
     "price": 390,
     "category": "main",
-    "description": "Juciy grilled chicken with indian herbs",
+    "description": "Juicy grilled chicken with traditional Indian herbs.",
     "image": "images/tandoori-chicken.jpg.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Chocolate Eclair",
+    "price": 250,
+    "category": "dessert",
+    "description": "Light and airy pastry filled with rich chocolate cream.",
+    "image": "images/Chocolate Éclair.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Tiramisu",
+    "price": 300,
+    "category": "dessert",
+    "description": "Classic Italian dessert with mascarpone, coffee, and cocoa.",
+    "image": "images/Tiramisu.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Lemon Tart",
+    "price": 220,
+    "category": "dessert",
+    "description": "Buttery tart shell filled with zesty lemon curd.",
+    "image": "images/Lemon Tart.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Strudel",
+    "price": 280,
+    "category": "dessert",
+    "description": "Traditional Austrian pastry filled with spiced apples and raisins.",
+    "image": "images/Strudel.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Macarons",
+    "price": 200,
+    "category": "dessert",
+    "description": "Colorful French almond meringue cookies with flavored filling.",
+    "image": "images/Macaron.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Profiteroles",
+    "price": 270,
+    "category": "dessert",
+    "description": "Choux pastry balls filled with cream and topped with chocolate sauce.",
+    "image": "images/Profiteroles.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Panna Cotta",
+    "price": 250,
+    "category": "dessert",
+    "description": "Smooth Italian cream dessert served with fresh berries.",
+    "image": "images/Panna Cotta.jpg"
   }
 ]
